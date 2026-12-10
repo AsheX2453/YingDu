@@ -1,0 +1,13 @@
+映读随附本地推理组件
+
+Qwen3-1.7B，Qwen Team，Apache License 2.0
+https://huggingface.co/Qwen/Qwen3-1.7B
+Q4_K_M 量化文件由 Unsloth 发布，本应用使用以下固定版本
+https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/tree/d7f544eead698dbd1f15126ef60b45a1e1933222
+模型 SHA-256
+b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897
+许可证全文见 Qwen-LICENSE.txt。
+
+llama.cpp / ggml，MIT License
+https://github.com/ggml-org/llama.cpp/releases/tag/b13146
+随附该发行版 XCFramework 中的 macOS 框架。许可证全文见 llama-LICENSE.txt。
